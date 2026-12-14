@@ -1,0 +1,13 @@
+{
+  "name": "io.veloflow/veloflow",
+  "title": "VeloFlow",
+  "description": "Read-only access to your VeloFlow accounts: balances, net worth, spending, transactions, paychecks, bills and debts. Requires VeloFlow Pro. Cannot move money.",
+  "version": "1.0.0",
+  "websiteUrl": "https://veloflow.io/help#ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://veloflow.io/api/mcp"
+    }
+  ]
+}
